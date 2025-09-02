@@ -1,0 +1,42 @@
+{
+  "name": "tdd-guard-catch2",
+  "version": "1.0.0",
+  "description": "Catch2 C++ test reporter for TDD Guard",
+  "main": "dist/index.js",
+  "bin": {
+    "tdd-guard-catch2": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublish": "npm run build"
+  },
+  "keywords": [
+    "tdd-guard",
+    "catch2",
+    "cpp",
+    "testing",
+    "reporter"
+  ],
+  "author": "TDD Guard",
+  "license": "MIT",
+  "dependencies": {
+    "minimatch": "^10.0.3",
+    "xml2js": "^0.6.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/xml2js": "^0.4.14",
+    "typescript": "^5.0.0",
+    "vitest": "^1.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
